@@ -1,0 +1,12 @@
+# Compiled program
+quiz_game
+quiz_game.exe
+*.o
+*.out
+
+# Generated game history / leaderboard
+quiz_results.txt
+
+# IDE and editor files
+.vscode/
+.idea/
